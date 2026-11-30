@@ -1,0 +1,11 @@
+# Claves y secretos: nunca se suben al repositorio
+*.pem
+*.key
+*.ppk
+id_rsa*
+.env
+.env.*
+
+# Sistema
+.DS_Store
+Thumbs.db
